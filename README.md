@@ -1,6 +1,6 @@
-# FinTrack – Income & Expense Tracker
+# FinTrack – Financial Insights and Tracking System
 
-FinTrack is a full-stack web application built to simplify personal finance management. It allows users to easily record and monitor their income and expenses in one place, making it easier to stay on top of their financial habits.
+Finance Tracking is a full-stack web application built to simplify personal finance management. It allows users to easily record and monitor their income and expenses in one place, making it easier to stay on top of their financial habits.
 
 The application is developed using React for the frontend, Spring Boot for the backend, and MySQL as the database. It offers a clean and intuitive interface where users can log transactions, categorize their spending, and view summaries of their financial activity.
 
@@ -39,8 +39,8 @@ The application is developed using React for the frontend, Spring Boot for the b
 ### 1- Clone Repository
 
 ```bash
-git clone https://github.com/falakn2405/FinTrack.git
-cd FinTrack
+git clone https://github.com/falakn2405/FinanceTracking.git
+cd FinanceTracking
 ```
 
 ### 2- Backend Setup (Spring Boot)
@@ -48,7 +48,7 @@ Update application.properties
 - Configure Database (MySQL)
 
 ```bash
-spring.datasource.url=jdbc:mysql://localhost:3306/fintrack
+spring.datasource.url=jdbc:mysql://localhost:3306/financeTracking
 spring.datasource.username=root
 spring.datasource.password=your_password
 ```
